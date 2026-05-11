@@ -32,7 +32,7 @@ Aqui podemos ver as rotas criadas e os testes de sucesso (201 Created).
 ### Criação de Tarefa com Vínculo de Usuário
 Exemplo de uma tarefa criada com sucesso, já vinculada ao `owner_id` do usuário logado.
 ![Task Created](./screenshots/Post_Token.png)
-![Task Created](./screenshots/Post_Tasks.png)
+![Task Created](./screenshots/PostTasks.png)
 
 ### Persistência Relacional no MySQL
 Visualização da tabela de tarefas no MySQL Workbench, demonstrando os dados salvos e a integridade referencial.
